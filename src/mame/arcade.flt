@@ -611,6 +611,7 @@ konami/pingpong.cpp
 konami/piratesh.cpp
 konami/plygonet.cpp
 konami/pooyan.cpp
+konami/ppstatn.cpp
 konami/qdrmfgp.cpp
 konami/quickpick5.cpp
 konami/rockrage.cpp
@@ -691,6 +692,7 @@ misc/amuzy.cpp
 misc/anes.cpp
 misc/arachnid.cpp
 misc/artmagic.cpp
+misc/asahi_z80.cpp
 misc/astrafr.cpp
 misc/atronic.cpp
 misc/attckufo.cpp
@@ -698,6 +700,7 @@ misc/avt.cpp
 misc/babysuprem.cpp
 misc/bailey.cpp
 misc/banpresto_bpsc68000.cpp
+misc/banpresto_tomy_h8s.cpp
 misc/beaminv.cpp
 misc/beezer.cpp
 misc/bingoman.cpp
@@ -741,7 +744,6 @@ misc/cwheel.cpp
 misc/cybertnk.cpp
 misc/daryde.cpp
 misc/dcheese.cpp
-misc/ddz.cpp
 misc/dfruit.cpp
 misc/dgpix.cpp
 misc/diamondking.cpp
@@ -836,6 +838,7 @@ misc/laserbas.cpp
 misc/laz_aftrshok.cpp
 misc/laz_ribrac.cpp
 misc/lependu.cpp
+misc/lgtz80.cpp
 misc/limenko.cpp
 misc/ltcasino.cpp
 misc/luckybal.cpp
@@ -843,7 +846,6 @@ misc/magic10.cpp
 misc/magicard.cpp
 misc/magicfly.cpp
 misc/magictg.cpp
-misc/magreel.cpp
 misc/magtouch.cpp
 misc/majorpkr.cpp
 misc/malzak.cpp
@@ -907,9 +909,11 @@ misc/psattack.cpp
 misc/pse.cpp
 misc/quizo.cpp
 misc/quizpun2.cpp
+misc/ramstar.cpp
 misc/rawthrillspc.cpp
 misc/rcorsair.cpp
 misc/re900.cpp
+misc/reelmag.cpp
 misc/rgum.cpp
 misc/roul.cpp
 misc/rulechan.cpp
@@ -939,6 +943,7 @@ misc/stuntair.cpp
 misc/su2000.cpp
 misc/summit.cpp
 misc/sumt8035.cpp
+misc/syvg.cpp
 misc/tapatune.cpp
 misc/tattack.cpp
 misc/taxidriv.cpp
@@ -947,6 +952,7 @@ misc/tecnodar.cpp
 misc/thayers.cpp
 misc/tickee.cpp
 misc/timelimt.cpp
+misc/tjf_vr0.cpp
 misc/tmspoker.cpp
 misc/tomsadvs.cpp
 misc/toratora.cpp
@@ -956,6 +962,7 @@ misc/truco.cpp
 misc/trucocl.cpp
 misc/truesys.cpp
 misc/trvmadns.cpp
+misc/tstech_vr0.cpp
 misc/ttchamp.cpp
 misc/tugboat.cpp
 misc/tvg01.cpp
@@ -975,7 +982,6 @@ misc/vlc.cpp
 misc/vlc34010.cpp
 misc/voyager.cpp
 misc/vpoker.cpp
-misc/vroulet.cpp
 misc/whtm68k.cpp
 misc/winbingo.cpp
 misc/wms.cpp
@@ -1281,6 +1287,7 @@ sealy/sealy_eagle.cpp
 sealy/sealy_fr.cpp
 sealy/sealy_m16c.cpp
 sealy/sealy_z80.cpp
+sealy/sealy_z80_8bpp.cpp
 sega/angelkds.cpp
 sega/anyworks.cpp
 sega/bingoc.cpp
@@ -1414,7 +1421,6 @@ sigma/sigmab52.cpp
 sigma/sigmab88.cpp
 sigma/sigmab98.cpp
 sigma/spiders.cpp
-skeleton/banpresto_tomy_h8s.cpp
 skeleton/biorhythm.cpp
 skeleton/biorhythm_fp.cpp
 skeleton/bolsaint.cpp
@@ -1432,17 +1438,15 @@ skeleton/extrema_m27sv.cpp
 skeleton/fdek_h8s.cpp
 skeleton/flashgun.cpp
 skeleton/flashvga2.cpp
-skeleton/gamebox.cpp
+skeleton/futsala.cpp
 skeleton/ganbaremo.cpp
 skeleton/happyvideo.cpp
 skeleton/highway_m68k.cpp
 skeleton/hkcastle.cpp
 skeleton/hkfbingo.cpp
-skeleton/iam2.cpp
 skeleton/jinhuang6.cpp
 skeleton/kkcount.cpp
 skeleton/lanmao.cpp
-skeleton/lgtz80.cpp
 skeleton/luckyjkr.cpp
 skeleton/madmoney2.cpp
 skeleton/megacrane.cpp
@@ -1457,7 +1461,6 @@ skeleton/sgm.cpp
 skeleton/shoken_md06.cpp
 skeleton/st25.cpp
 skeleton/sterz80.cpp
-skeleton/syvg.cpp
 skeleton/testlove.cpp
 skeleton/turnierdart.cpp
 skeleton/tvcobrasd.cpp
@@ -1651,6 +1654,7 @@ tecmo/bombjack.cpp
 tecmo/gaiden.cpp
 tecmo/lvcards.cpp
 tecmo/pbaction.cpp
+tecmo/rusroul.cpp
 tecmo/senjyo.cpp
 tecmo/shadoww_ms.cpp
 tecmo/solomon.cpp
